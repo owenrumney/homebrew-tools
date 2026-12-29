@@ -2,7 +2,7 @@ cask "mdview" do
   name "mdview"
   desc "Render Markdown with Mermaid etc as html with live updating."
   homepage "https://github.com/owenrumney/mdview"
-  version "0.3.0"
+  version "0.3.2"
 
   livecheck do
     skip "Auto-generated on release."
@@ -11,12 +11,12 @@ cask "mdview" do
   on_macos do
     on_intel do
       url "https://github.com/owenrumney/mdview/releases/download/v#{version}/mdview_darwin_amd64.tar.gz"
-      sha256 "d783bcbbdaf5651ea0115a32e045cd81d69fd47af00e12318ec7cf11f14f2be6"
+      sha256 "b8a0c4594e63db43deeab7f1db5904a138f076292c7725a8a68c85986670c283"
       binary "mdview"
     end
     on_arm do
       url "https://github.com/owenrumney/mdview/releases/download/v#{version}/mdview_darwin_arm64.tar.gz"
-      sha256 "3cce8f2b4b5c2a29b031f9de05683c4a8ccfa484be7e6104cce72aef32f0a9f9"
+      sha256 "dd85ff90be5fb87542af2418bf7f225d3acc9077d3d8c5ec30aa1584c6ef6090"
       binary "mdview"
     end
   end
@@ -24,12 +24,12 @@ cask "mdview" do
   on_linux do
     on_intel do
       url "https://github.com/owenrumney/mdview/releases/download/v#{version}/mdview_linux_amd64.tar.gz"
-      sha256 "344fa9dbd81764b9938e8bcd6f6f48b88ba70e39c1c0ab59e6de9924b3ebff73"
+      sha256 "3f630fb00cf38489d6888ee3e9a1cf8d1cbd59292468575e0b4514a2def2b861"
       binary "mdview"
     end
     on_arm do
       url "https://github.com/owenrumney/mdview/releases/download/v#{version}/mdview_linux_arm64.tar.gz"
-      sha256 "1266d530483e26521ae7e7f9741bb5779f8c23e4fac984f085e9d1262686e407"
+      sha256 "6d2f8d5d38f12aed0342aa3f5f2eae72d70dbbfd3a62b7312f9fad999ef34b1b"
       binary "mdview"
     end
   end
